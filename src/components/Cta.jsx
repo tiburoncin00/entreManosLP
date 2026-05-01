@@ -38,7 +38,7 @@ export default function Cta() {
           Entre Manos elimina el caos del agendamiento manual para que las profesionales hagan lo que mejor saben: crear belleza.
         </p>
        <div className="reveal" style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <button className="btn-fill" onClick={() => window.open('https://chair-logo-44985023.figma.site/', '_blank')}>
+          <button className="btn-fill" onClick={() => window.open('https://cookie-horn-13079715.figma.site//', '_blank')}>
             Ver prototipo en Figma
           </button>
           <button className="btn-ghost" onClick={() => window.open('https://wa.me/573233174441', '_blank')}
@@ -49,7 +49,7 @@ export default function Cta() {
             </svg>
             Contáctanos
           </button>
-          <button className="btn-ghost" onClick={() => window.open('https://github.com/tiburoncin00', '_blank')}>
+          <button className="btn-ghost" onClick={() => window.open('https://github.com/tiburoncin00/entreManosLP', '_blank')}>
             Ver en GitHub
           </button>
         </div>
