@@ -13,7 +13,7 @@ export default function Problema() {
 
   const problemas = [
     { num: '01', titulo: 'Tiempo perdido.', desc: 'Las profesionales pierden horas respondiendo llamadas y mensajes para confirmar citas manualmente.' },
-    { num: '02', titulo: 'Citas fantasma.', desc: 'Sin abono, los clientes no se presentan y el cupo queda vacío — dinero y tiempo que no regresan.' },
+    { num: '02', titulo: 'Citas fantasma.', desc: 'Sin abono, los clientes no se presentan y el cupo queda vacío, dinero y tiempo que no regresan.' },
     { num: '03', titulo: 'Sin visibilidad.', desc: 'El administrador no tiene reportes claros de ingresos ni rendimiento del equipo en tiempo real.' },
   ]
 
